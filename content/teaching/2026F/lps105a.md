@@ -67,8 +67,8 @@ At the beginning of the term, each student should pick one day from weeks 1-5, a
 - **Week 10** (12/1, 12/3): The Well-Ordering Theorem, cardinals, the Continuum Hypothesis and further topics
     - Presenters:
         - Tuesday: Mabel (9.5), Damon (9.6)
-        - Thursday: Hovhannes, Diana, Michael G, Neela (10.1)
-        - (Still needed for Part II: Caitlin, Neela, Ziye)
+        - Thursday: Michael G (9.7), Hovhannes, Diana, Neela (10.1)
+        - (Still needed for Part II: Caitlin, Haleigh, Ziye)
 
 ## Goals and assignments
 
