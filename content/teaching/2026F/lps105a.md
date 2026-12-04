@@ -15,8 +15,11 @@ Each week, six students will each present one of the exercises from that section
 
 At the beginning of the term, each student should pick one day from weeks 1-5, and one day from weeks 6-10, to do a presentation. We will meet to talk about which specific exercise you will pick as the dates get closer.
 
-[Class notes (PDF, version of 24 November 2026)](/teaching/2026F/lps105a/set-theory-notes.pdf){: .button }
-[Exercises only (PDF, version of 24 November 2026)](/teaching/2026F/lps105a/set-theory-exercises.pdf){: .button }
+[Class notes (PDF, version of 3 December 2026)](/teaching/2026F/lps105a/set-theory-notes.pdf){: .button }
+[Exercises only (PDF, version of 3 December 2026)](/teaching/2026F/lps105a/set-theory-exercises.pdf){: .button }
+
+The notes and exercises now end with a Section 11 of bonus topics.
+{: .note }
 
 
 ## Class schedule
@@ -67,8 +70,8 @@ At the beginning of the term, each student should pick one day from weeks 1-5, a
 - **Week 10** (12/1, 12/3): The Well-Ordering Theorem, cardinals, the Continuum Hypothesis and further topics
     - Presenters:
         - Tuesday: Mabel (9.5), Damon (9.6)
-        - Thursday: Michael G (9.7), Hovhannes, Diana, Neela (10.1)
-        - (Still needed for Part II: Caitlin, Haleigh, Ziye)
+        - Thursday: Michael G (9.7), Neela (10.1), Diana (10.2)
+        - (Still needed for Part II: Caitlin, Haleigh, Ziye, Hovhannes)
 
 ## Goals and assignments
 
