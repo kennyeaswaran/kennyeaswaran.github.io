@@ -204,6 +204,38 @@ a URL back to the term doesn't 404. Every migrated page needs a `redirects`
 entry for its old Google Sites path, and a `page:` field on the matching record
 in the CV project's `data/teaching.yaml`.
 
+**Working on one course from another session.** Kenny prepares some courses in
+separate Claude Projects whose sessions are given this whole folder, so they
+can see this file and run the build. A session there that is working on one
+course keeps to that course:
+
+- **Yours to create and edit:** the course page and its subpages
+  (`content/teaching/<term>/<course>.md` and `content/teaching/<term>/<course>/`),
+  its files (`static/teaching/<term>/<course>/`), the term page
+  (`content/teaching/<term>/index.md`), and the course's entry in
+  `content/teaching.md`.
+- **Ask Kenny first** before changing anything else: `build.py`, `templates/`,
+  `static/style.css`, `site.yaml`, this file, or any other course's pages. If
+  the course needs a new kind of layout, say so rather than adding CSS.
+- **Don't edit an earlier term's pages.** Starting from a copy of the last
+  version is fine, but rewrite its internal links from the old term's path to
+  the new one (a copied `/teaching/2026Su/socsci19/meeting-3/` link still points
+  at Summer). Images and PDFs that haven't changed can stay where they are and
+  be linked from the old term's folder; put new or changed files under the new
+  term's folder.
+- **The conventions above still apply**: no hand-written back buttons, pipe
+  tables with many columns in a `.wide-table` wrapper, `\_` for blanks,
+  `git --no-optional-locks`, and a scratch-copy build to check the work.
+- **Don't commit or push**, and don't work in this folder while another
+  session is: there is one working copy, and two sessions editing
+  `teaching.md` at once will overwrite each other. The `page:` field in the CV
+  project's `data/teaching.yaml` is outside this folder; leave a note for
+  Kenny.
+
+Winter 2027's SocSci 19 was set up this way: `content/teaching/2027W/` has a
+term page and a placeholder `socsci19.md` (marked with an HTML comment) for the
+AI-literacy project to replace.
+
 ## Styling conventions
 
 All CSS is in `static/style.css`; the variables in `:root` (measure, colours,

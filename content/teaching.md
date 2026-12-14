@@ -10,6 +10,8 @@ expanded: ["At the University of California, Irvine"]
 
 <div class="terms" markdown="1">
 
+- <span class="term">[2027 Winter](/teaching/2027W/)</span>
+    - [SocSci 19: AI Literacy](/teaching/2027W/socsci19/)
 - <span class="term">[2026 Fall](/teaching/2026F/)</span>
     - [LPS 31: Probability and Inductive Logic](/teaching/2026F/lps31/)
     - [LPS 105A/205A: Set Theory and Mathematical Reasoning](/teaching/2026F/lps105a/)
