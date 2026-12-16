@@ -4,8 +4,8 @@
 
 ## Research articles
 
-- [“Generalizations of Risk-Weighted Expected Utility.”](/papers/risk-weighted-generalizations.pdf) Forthcoming in *Economics and Philosophy*. [(journal)](https://www.cambridge.org/core/journals/economics-and-philosophy/article/generalizations-of-riskweighted-expected-utility/1D42FA57D0CF2289EA7A7C45628CFF35){: .alt }
 - (with Reuben Stern) [“Diachronic and Interpersonal Coherence.”](https://philpapers.org/rec/EASDAI-3) Forthcoming in *Towards an Expansive Epistemology: Norms, Action, and the Social Sphere*, eds. Amy Flowerree and Baron Reed.
+- [“Generalizations of Risk-Weighted Expected Utility.”](/papers/risk-weighted-generalizations.pdf) *Economics and Philosophy* **42**:3, (2026), 617-644. [(journal)](https://doi.org/10.1017/S0266267125100618){: .alt }
 - (with Michael Nielsen) [“Updating by Maximizing Expected Accuracy in Infinite, Non-Partitional Settings.”](/papers/nielsen-infinite-accuracy.pdf) *Journal of Philosophical Logic* **54**:5, (2025), 1095-1134. [(journal)](https://doi.org/10.1007/s10992-025-09814-6){: .alt }
 - (with Ben Levinstein and Ted Shear) [“Tickles, Iteration, and Habits.”](/papers/tickles-iteration-habits.pdf) *Theory and Decision*, (2025). [(journal)](https://doi.org/10.1007/s11238-025-10080-w){: .alt }
 - [“Bullshit Activities.”](/papers/bullshit-activities.pdf) *Analytic Philosophy* **66**:3, (2025), 306-328. [(journal)](https://onlinelibrary.wiley.com/doi/10.1111/phib.12328){: .alt }
@@ -37,7 +37,7 @@
 
 ## Expository and survey work
 
-- “Bayesian and Rational Choice Approaches to Measuring Confidence.” Forthcoming in *Oxford Handbook of the Cognitive Science of Belief*, eds. Tania Lombrozo and Neil Van Leeuwen. <span class="entry-aside">Chapter 34</span>
+- [“Bayesian and Rational Choice Approaches to Measuring Confidence.”](/papers/measuring-confidence-handbook.pdf) *The Oxford Handbook of the Cognitive Science of Belief*, eds. Neil Van Leeuwen and Tania Lombrozo, (2026), 610-623. [(publisher)](https://doi.org/10.1093/9780191997907.003.0036){: .alt } <span class="entry-aside">Chapter 34</span>
 - [“Knowledge, Symbols, and Understanding.”](/papers/knowledge-symbols-understanding.pdf) *The Philosophy of Ted Chiang*, ed. David Friedell, (2025). [(publisher)](https://link.springer.com/chapter/10.1007/978-3-031-81662-8_13){: .alt }
 - (with Alan Hájek, Paolo Mancosu, and Graham Oppy) [“Infinity.”](https://plato.stanford.edu/entries/infinity/) *Stanford Encyclopedia of Philosophy*, ed. Ed Zalta, (2021). <span class="entry-aside">Revised 2025</span>
 - [“Conditional Probabilities.”](/papers/conditional-probabilities-ohfe.pdf) *Open Handbook of Formal Epistemology*, eds. Richard Pettigrew and Jonathan Weisberg, (2019), 131-198. [(publisher)](https://philpapers.org/rec/PETTOH-2){: .alt } <span class="entry-aside">Chapter 4</span>
