@@ -39,6 +39,7 @@ distinctions among infinitary decision problems.
 
 ## Media and public writing
 
+- ["Academic publishing should put readers first"](https://doi.org/10.1136/jmepb-2026-000372), *JME Practical Bioethics* (December 2026)
 - Appearance in a [Veritasium video](https://www.youtube.com/watch?v=Ol18JoeXlVI) about the Newcomb Problem (2026)
 - [Quoted in *Le Monde*](https://www.lemonde.fr/les-decodeurs/article/2024/11/26/le-fragile-temoignage-de-connor-reed-l-homme-qui-aurait-attrape-le-covid-19-avant-tout-le-monde_6414733_4355770.html) on the epistemology of early COVID cases (November 2024)
 - [Quoted in *The Atlantic*](https://www.theatlantic.com/technology/archive/2024/10/win-probability-sports/680238/) on "win probability" in sports (October 2024)
@@ -49,6 +50,7 @@ distinctions among infinitary decision problems.
 - ["What is it like to be a philosopher of Asian-American descent?"](https://cdn.ymaws.com/www.apaonline.org/resource/collection/2EAF6689-4B0D-4CCB-9DC6-FB926D8FF530/AsianV20n1.pdf), *APA Newsletter on Asian and Asian American Philosophers and Philosophy* (2020)
 - [Interview](https://www.thinkaboutsport.com/kenny-easwaran) at Think About Sport, with Ben Genta (2019)
 - ["Mutualistic Anteraction"](https://dailyant.com/2017/10/16/philosophy-phriday-mutualistic-anteractions/), the Daily Ant, hosted by Benjamin Blanchard (October 2017)
+- ["Redefining Statistical Significance"](/papers/redefining-statistical-significance.pdf), with 71 other authors, *Nature Human Behaviour* (2017) [(journal)](https://www.nature.com/articles/s41562-017-0189-z){: .alt }
 - [Appearance on the *Rationally Speaking* podcast](http://rationallyspeakingpodcast.org/show/rs140-kenny-easwaran-on-newcombs-paradox-and-the-tragedy-of.html), with Julia Galef (August 2015)
 - [Appearance on *Philosophy TV*](http://www.philostv.com/jonathan-weisberg-and-kenny-easwaran/), with Jonathan Weisberg (July 2011)
 
